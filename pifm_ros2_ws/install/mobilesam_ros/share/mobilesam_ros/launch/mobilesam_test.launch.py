@@ -1,0 +1,1 @@
+/root/spot_ws/build/mobilesam_ros/launch/mobilesam_test.launch.py

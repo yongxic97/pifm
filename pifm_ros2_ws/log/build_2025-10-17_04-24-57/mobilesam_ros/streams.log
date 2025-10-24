@@ -1,0 +1,26 @@
+[0.358s] Invoking command in '/root/spot_ws/build/mobilesam_ros': PYTHONPATH=/root/spot_ws/build/mobilesam_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/spot_ws/install/mobilesam_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/spot_ws/build/mobilesam_ros/build --no-deps symlink_data
+[0.508s] running develop
+[0.590s] running egg_info
+[0.590s] creating mobilesam_ros.egg-info
+[0.590s] writing mobilesam_ros.egg-info/PKG-INFO
+[0.590s] writing dependency_links to mobilesam_ros.egg-info/dependency_links.txt
+[0.590s] writing entry points to mobilesam_ros.egg-info/entry_points.txt
+[0.590s] writing requirements to mobilesam_ros.egg-info/requires.txt
+[0.590s] writing top-level names to mobilesam_ros.egg-info/top_level.txt
+[0.591s] writing manifest file 'mobilesam_ros.egg-info/SOURCES.txt'
+[0.592s] reading manifest file 'mobilesam_ros.egg-info/SOURCES.txt'
+[0.592s] writing manifest file 'mobilesam_ros.egg-info/SOURCES.txt'
+[0.593s] running build_ext
+[0.593s] Creating /root/spot_ws/install/mobilesam_ros/lib/python3.10/site-packages/mobilesam-ros.egg-link (link to .)
+[0.594s] Installing mobilesam_node script to /root/spot_ws/install/mobilesam_ros/bin
+[0.594s] 
+[0.594s] Installed /root/spot_ws/build/mobilesam_ros
+[0.594s] running symlink_data
+[0.594s] creating /root/spot_ws/install/mobilesam_ros/share/ament_index
+[0.594s] creating /root/spot_ws/install/mobilesam_ros/share/ament_index/resource_index
+[0.594s] creating /root/spot_ws/install/mobilesam_ros/share/ament_index/resource_index/packages
+[0.594s] symbolically linking /root/spot_ws/build/mobilesam_ros/resource/mobilesam_ros -> /root/spot_ws/install/mobilesam_ros/share/ament_index/resource_index/packages
+[0.594s] symbolically linking /root/spot_ws/build/mobilesam_ros/package.xml -> /root/spot_ws/install/mobilesam_ros/share/mobilesam_ros
+[0.594s] creating /root/spot_ws/install/mobilesam_ros/share/mobilesam_ros/launch
+[0.594s] symbolically linking /root/spot_ws/build/mobilesam_ros/launch/mobilesam_test.launch.py -> /root/spot_ws/install/mobilesam_ros/share/mobilesam_ros/launch
+[0.611s] Invoked command in '/root/spot_ws/build/mobilesam_ros' returned '0': PYTHONPATH=/root/spot_ws/build/mobilesam_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/spot_ws/install/mobilesam_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/spot_ws/build/mobilesam_ros/build --no-deps symlink_data

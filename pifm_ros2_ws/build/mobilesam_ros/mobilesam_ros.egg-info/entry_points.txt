@@ -1,0 +1,3 @@
+[console_scripts]
+mobilesam_node = mobilesam_ros.mobilesam_node:main
+

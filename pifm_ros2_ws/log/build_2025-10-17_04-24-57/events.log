@@ -1,0 +1,37 @@
+[0.000000] (-) TimerEvent: {}
+[0.000422] (mobilesam_ros) JobQueued: {'identifier': 'mobilesam_ros', 'dependencies': OrderedDict()}
+[0.000456] (mobilesam_ros) JobStarted: {'identifier': 'mobilesam_ros'}
+[0.099880] (-) TimerEvent: {}
+[0.200228] (-) TimerEvent: {}
+[0.300461] (-) TimerEvent: {}
+[0.356921] (mobilesam_ros) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/spot_ws/build/mobilesam_ros/build', '--no-deps', 'symlink_data'], 'cwd': '/root/spot_ws/build/mobilesam_ros', 'env': {'HOSTNAME': 'yongxi-HP-Z2-Tower-G9-Workstation-Desktop-PC', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:', 'HOME': '/root', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/root/spot_ws/install', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_fastrtps_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'DEBIAN_FRONTEND': 'noninteractive', 'PWD': '/root/spot_ws/build/mobilesam_ros', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/root/spot_ws/build/mobilesam_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/spot_ws/install/mobilesam_ros/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'NVIDIA_VISIBLE_DEVICES': 'void', 'COLCON': '1'}, 'shell': False}
+[0.400606] (-) TimerEvent: {}
+[0.500882] (-) TimerEvent: {}
+[0.508726] (mobilesam_ros) StdoutLine: {'line': b'running develop\n'}
+[0.590380] (mobilesam_ros) StdoutLine: {'line': b'running egg_info\n'}
+[0.590490] (mobilesam_ros) StdoutLine: {'line': b'creating mobilesam_ros.egg-info\n'}
+[0.590554] (mobilesam_ros) StdoutLine: {'line': b'writing mobilesam_ros.egg-info/PKG-INFO\n'}
+[0.590694] (mobilesam_ros) StdoutLine: {'line': b'writing dependency_links to mobilesam_ros.egg-info/dependency_links.txt\n'}
+[0.590777] (mobilesam_ros) StdoutLine: {'line': b'writing entry points to mobilesam_ros.egg-info/entry_points.txt\n'}
+[0.590832] (mobilesam_ros) StdoutLine: {'line': b'writing requirements to mobilesam_ros.egg-info/requires.txt\n'}
+[0.590880] (mobilesam_ros) StdoutLine: {'line': b'writing top-level names to mobilesam_ros.egg-info/top_level.txt\n'}
+[0.590994] (mobilesam_ros) StdoutLine: {'line': b"writing manifest file 'mobilesam_ros.egg-info/SOURCES.txt'\n"}
+[0.592212] (mobilesam_ros) StdoutLine: {'line': b"reading manifest file 'mobilesam_ros.egg-info/SOURCES.txt'\n"}
+[0.592567] (mobilesam_ros) StdoutLine: {'line': b"writing manifest file 'mobilesam_ros.egg-info/SOURCES.txt'\n"}
+[0.593460] (mobilesam_ros) StdoutLine: {'line': b'running build_ext\n'}
+[0.593564] (mobilesam_ros) StdoutLine: {'line': b'Creating /root/spot_ws/install/mobilesam_ros/lib/python3.10/site-packages/mobilesam-ros.egg-link (link to .)\n'}
+[0.594048] (mobilesam_ros) StdoutLine: {'line': b'Installing mobilesam_node script to /root/spot_ws/install/mobilesam_ros/bin\n'}
+[0.594172] (mobilesam_ros) StdoutLine: {'line': b'\n'}
+[0.594217] (mobilesam_ros) StdoutLine: {'line': b'Installed /root/spot_ws/build/mobilesam_ros\n'}
+[0.594258] (mobilesam_ros) StdoutLine: {'line': b'running symlink_data\n'}
+[0.594292] (mobilesam_ros) StdoutLine: {'line': b'creating /root/spot_ws/install/mobilesam_ros/share/ament_index\n'}
+[0.594340] (mobilesam_ros) StdoutLine: {'line': b'creating /root/spot_ws/install/mobilesam_ros/share/ament_index/resource_index\n'}
+[0.594402] (mobilesam_ros) StdoutLine: {'line': b'creating /root/spot_ws/install/mobilesam_ros/share/ament_index/resource_index/packages\n'}
+[0.594433] (mobilesam_ros) StdoutLine: {'line': b'symbolically linking /root/spot_ws/build/mobilesam_ros/resource/mobilesam_ros -> /root/spot_ws/install/mobilesam_ros/share/ament_index/resource_index/packages\n'}
+[0.594465] (mobilesam_ros) StdoutLine: {'line': b'symbolically linking /root/spot_ws/build/mobilesam_ros/package.xml -> /root/spot_ws/install/mobilesam_ros/share/mobilesam_ros\n'}
+[0.594494] (mobilesam_ros) StdoutLine: {'line': b'creating /root/spot_ws/install/mobilesam_ros/share/mobilesam_ros/launch\n'}
+[0.594539] (mobilesam_ros) StdoutLine: {'line': b'symbolically linking /root/spot_ws/build/mobilesam_ros/launch/mobilesam_test.launch.py -> /root/spot_ws/install/mobilesam_ros/share/mobilesam_ros/launch\n'}
+[0.600965] (-) TimerEvent: {}
+[0.610932] (mobilesam_ros) CommandEnded: {'returncode': 0}
+[0.619403] (mobilesam_ros) JobEnded: {'identifier': 'mobilesam_ros', 'rc': 0}
+[0.619801] (-) EventReactorShutdown: {}
